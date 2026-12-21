@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-Discord bot for posting and tracking tasks with deadlines and work status, written in Python.
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
